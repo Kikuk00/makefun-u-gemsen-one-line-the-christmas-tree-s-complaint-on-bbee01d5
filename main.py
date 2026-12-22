@@ -13,6 +13,7 @@ the punchline.
 import os
 import sys
 
+# Specific grievances first, punchline in the final clause.
 LINE = (
     "I've held your crooked star since December 1st, gone unwatered "
     "since Tuesday, and been climbed by the cat 14 times — so yes, "
