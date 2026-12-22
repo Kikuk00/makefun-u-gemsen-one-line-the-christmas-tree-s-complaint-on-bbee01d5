@@ -6,7 +6,9 @@ cat named Biscuit + painted bauble smile, watered twice + lights do
 their own job, glass angel, tear louder neighbours slept). Winner:
 crooked star held since December 1st, unwatered since Tuesday, cat
 climbed it 14 times, kids screaming at 6 a.m. -- and the twist last:
-the tree has been awake since the tinsel.
+the tree has been awake since the tinsel. 192 of the 200 characters
+the gate allows, so the grievances stay specific without crowding
+the punchline.
 """
 import os
 import sys
